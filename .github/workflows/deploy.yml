@@ -62,3 +62,14 @@ jobs:
           curl -fsS -X POST https://dar4datascience.com/mcp \
             -H 'content-type: application/json' \
             -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -q score_job_fit
+          # Assert the published profile facts, not just that the site is up.
+          # The HTML puts the value and the label in separate elements, so strip tags.
+          for i in $(seq 1 12); do
+            if curl -fsS https://dar4datascience.com/ | sed 's/<[^>]*>/ /g' | tr -s ' \n' ' ' | grep -q "7 years experience" \
+              && curl -fsS https://dar4datascience.com/llms.txt | grep -q "7 years of experience"; then
+              break
+            fi
+            echo "waiting for the new profile to publish ($i)"; sleep 5
+          done
+          curl -fsS https://dar4datascience.com/ | sed 's/<[^>]*>/ /g' | tr -s ' \n' ' ' | grep -q "7 years experience"
+          curl -fsS https://dar4datascience.com/llms.txt | grep -q "7 years of experience"
