@@ -1,8 +1,8 @@
 # Daniel Amieva Rodriguez
 
-> Senior Full-Stack Data Engineer | Data Lakes from Scratch | Multi-Cloud (AWS, GCP, Azure) | Backend-to-Analytics Delivery. Mexico City, Mexico. 6+ years of experience.
+> Senior Full-Stack Data Engineer | Data Lakes from Scratch | Multi-Cloud (AWS, GCP, Azure) | Backend-to-Analytics Delivery. Mexico City, Mexico. 7 years of experience.
 
-Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico City with 6+ years of experience delivering data platforms end to end across AWS, GCP, and Azure. He architects data lakes from scratch (a medallion lake on AWS Glue, Step Functions, Lambda, and DMS at TeamStation AI) and takes over existing platforms to optimize them (BigQuery tuning and asset decommissioning worth USD 1M+ per year at Rackspace Technology; 40% faster Spark SQL at DiDi Food). He works the full stack of the data path: FastAPI and Django backend modules that send application data into the lake, integrations with 10+ third-party services and APIs (Azure Monitor, ServiceNow, LeanIX, SharePoint, Power BI, CleverTap, ThoughtSpot), cross-cloud streaming (AWS to BigQuery via Kafka), CI/CD and infrastructure as code, and LLM/MCP integration so business users and AI agents can query governed data. Previous roles: Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.
+Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico City with 7 years of experience delivering data platforms end to end across AWS, GCP, and Azure. He architects data lakes from scratch (a medallion lake on AWS Glue, Step Functions, Lambda, and DMS at TeamStation AI) and takes over existing platforms to optimize them (BigQuery tuning and asset decommissioning worth USD 1M+ per year at Rackspace Technology; 40% faster Spark SQL at DiDi Food). He works the full stack of the data path: FastAPI and Django backend modules that send application data into the lake, integrations with 10+ third-party services and APIs (Azure Monitor, ServiceNow, LeanIX, SharePoint, Power BI, CleverTap, ThoughtSpot), cross-cloud streaming (AWS to BigQuery via Kafka), CI/CD and infrastructure as code, and LLM/MCP integration so business users and AI agents can query governed data. Previous roles: Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.
 
 ## What I bring
 
@@ -27,13 +27,13 @@ Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico Cit
 ## Skills
 
 - Languages: Python, SQL, PySpark, R, JavaScript, Bash
-- AWS: Glue, Lambda, Step Functions, DMS, S3, Athena, SAM, CloudFormation
+- AWS: Glue, Glue Data Catalog, Lambda, Step Functions, MWAA, DMS, S3, Athena, Redshift, RDS, ECS, DynamoDB, IAM, CloudWatch, SAM, CloudFormation
 - GCP: BigQuery, Dataform, Dataproc, Dataflow / Apache Beam, Pub/Sub, Cloud Functions, Cloud Composer, Cloud Storage, Cloud Logging
-- Data Platforms & Processing: Databricks, Delta Lake, Unity Catalog, Spark, DuckDB, Kafka, Presto, Hive, PostgreSQL, Microsoft Fabric, NoSQL databases
-- Architecture & Modeling: Medallion architecture, ETL/ELT pipeline design, Streaming pipelines, Dimensional modeling (star / snowflake schema), Data governance
-- DevOps & IaC: GitHub Actions, GitLab CI, Terraform, Docker, Git / GitHub / GitLab / Bitbucket, Jira, Confluence
+- Data Platforms & Processing: Databricks, Databricks SQL, Workflows / Delta Live Tables, MLflow, Model Serving, Vector Search, Delta Lake, Unity Catalog, Apache Iceberg, Spark, DuckDB, Kafka, Presto, Hive, PostgreSQL, Microsoft Fabric, DynamoDB, MongoDB, Parquet
+- Architecture & Modeling: Medallion architecture, ETL/ELT pipeline design, Streaming pipelines, Dimensional modeling (star / snowflake schema), Slowly changing dimensions (SCD), Data Vault, Semantic layer and metric definitions, S3 partitioning and compaction, Data governance, Data quality with Great Expectations, dbt Cloud and dbt Core
+- DevOps & IaC: GitHub Actions, GitLab CI, Terraform, Docker, Kubernetes, Bash / cron / SSH, Git / GitHub / GitLab / Bitbucket, Jira, Confluence
 - BI & Analytics: Power BI, Tableau, Looker, ThoughtSpot (NLQ), Quarto
-- AI Engineering: LLM integration (OpenAI, Gemini), Model Context Protocol (MCP), Agentic AI frameworks, Structured outputs, Natural-language querying
+- AI Engineering: LLM integration (OpenAI, Gemini, Vertex AI), Agentic frameworks: LangGraph, LangChain, CrewAI, Google ADK, Model Context Protocol (MCP), OpenRouter, Ollama, RAG and vector search, Structured outputs, Natural-language querying
 - Backend: FastAPI, Django, REST APIs, OOP
 
 ## Links

@@ -1,8 +1,8 @@
 # Daniel Amieva Rodriguez
 
-> Senior Full-Stack Data Engineer | Data Lakes from Scratch | Multi-Cloud (AWS, GCP, Azure) | Backend-to-Analytics Delivery. Mexico City, Mexico. 6+ years of experience.
+> Senior Full-Stack Data Engineer | Data Lakes from Scratch | Multi-Cloud (AWS, GCP, Azure) | Backend-to-Analytics Delivery. Mexico City, Mexico. 7 years of experience.
 
-Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico City with 6+ years of experience delivering data platforms end to end across AWS, GCP, and Azure. He architects data lakes from scratch (a medallion lake on AWS Glue, Step Functions, Lambda, and DMS at TeamStation AI) and takes over existing platforms to optimize them (BigQuery tuning and asset decommissioning worth USD 1M+ per year at Rackspace Technology; 40% faster Spark SQL at DiDi Food). He works the full stack of the data path: FastAPI and Django backend modules that send application data into the lake, integrations with 10+ third-party services and APIs (Azure Monitor, ServiceNow, LeanIX, SharePoint, Power BI, CleverTap, ThoughtSpot), cross-cloud streaming (AWS to BigQuery via Kafka), CI/CD and infrastructure as code, and LLM/MCP integration so business users and AI agents can query governed data. Previous roles: Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.
+Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico City with 7 years of experience delivering data platforms end to end across AWS, GCP, and Azure. He architects data lakes from scratch (a medallion lake on AWS Glue, Step Functions, Lambda, and DMS at TeamStation AI) and takes over existing platforms to optimize them (BigQuery tuning and asset decommissioning worth USD 1M+ per year at Rackspace Technology; 40% faster Spark SQL at DiDi Food). He works the full stack of the data path: FastAPI and Django backend modules that send application data into the lake, integrations with 10+ third-party services and APIs (Azure Monitor, ServiceNow, LeanIX, SharePoint, Power BI, CleverTap, ThoughtSpot), cross-cloud streaming (AWS to BigQuery via Kafka), CI/CD and infrastructure as code, and LLM/MCP integration so business users and AI agents can query governed data. Previous roles: Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.
 
 ## What I bring
 
@@ -22,12 +22,15 @@ Architected an enterprise medallion data lake from scratch on AWS serverless and
 
 - Architected a ground-up medallion data lake (bronze/silver/gold) with custom Python packages and AWS Glue, Step Functions, Lambda, and DMS streaming.
 - Replaced Spark-heavy jobs with a DuckDB + Lambda architecture, cutting compute costs ~40% and processing time ~60% versus the equivalent Glue cluster approach.
+- Moved the lakehouse onto Apache Iceberg tables queried through DuckDB, replacing the previous table format to cut storage and compute cost while keeping the gold layer query-ready.
+- Owned the analytics domain across 12+ customer accounts: dimensional models (star schema, slowly changing dimensions), governed metric definitions, and curated feature and training datasets reused across teams.
+- Ran shell automation on Linux (bash, cron, SSH, log analysis) alongside MWAA and Step Functions orchestration, with CloudWatch monitoring and Great Expectations checks wired into CI.
 - Developed REST API endpoints with FastAPI and contributed to the Django backend, owning features end to end from API design to production deployment.
 - Offloaded analytics from the main application database into a dedicated PostgreSQL data warehouse and integrated ThoughtSpot BI for natural-language querying (NLQ).
 - Built an AI-enhanced Quarto documentation system covering Step Functions, Lambdas, and custom packages to speed up team onboarding.
 - Implemented CI/CD with GitHub Actions and infrastructure as code with AWS SAM, CloudFormation, and Terraform.
 
-Technologies: Python, SQL, PostgreSQL, AWS Glue, AWS Step Functions, AWS Lambda, AWS DMS, DuckDB, FastAPI, Django, ThoughtSpot, GitHub Actions, AWS SAM, CloudFormation, Terraform, Quarto
+Technologies: Python, SQL, PostgreSQL, AWS Glue, AWS Step Functions, AWS Lambda, AWS DMS, DuckDB, FastAPI, Django, ThoughtSpot, GitHub Actions, AWS SAM, CloudFormation, Terraform, Quarto, AWS MWAA, AWS Redshift, CloudWatch, Glue Data Catalog, Iceberg, dbt Cloud, Great Expectations, LangChain, Bash
 
 ### Business Intelligence Engineer IV at Rackspace Technology (2024 – 2025)
 
@@ -40,8 +43,11 @@ Built enterprise ETL automation on BigQuery, created the organization's first Po
 - Led BigQuery SQL performance tuning and decommissioning of stale assets, delivering estimated annual savings exceeding USD 1,000,000 and freeing 1,500+ engineering hours per year.
 - Built LLM-based applications for HR and BI use cases with OpenAI, Gemini, and agentic AI frameworks.
 - Worked with Databricks, Delta Lake, Unity Catalog, and GCP Dataproc/Dataflow for large-scale processing.
+- Built and operated the Databricks analytics platform: Unity Catalog row-level filters and column masks, Databricks SQL, Workflows and Delta Live Tables, model lifecycle in MLflow, models served through Model Serving, and embeddings retrieved through Vector Search.
+- Designed dimensional models (star schema, slowly changing dimensions) and a governed semantic layer of business metric definitions, validated with Great Expectations suites and A/B test analysis.
+- Automated pipeline operations with bash and cron on Linux (file staging, reprocesses, log analysis) and monitored runs in CloudWatch.
 
-Technologies: Python, SQL, BigQuery, Dataform, GitHub Actions, Power BI, Azure AD, Databricks, Delta Lake, PySpark, GCP Dataproc, GCP Dataflow, OpenAI API, Gemini API, Tableau, Jira
+Technologies: Python, SQL, BigQuery, Dataform, GitHub Actions, Power BI, Azure AD, Databricks, Delta Lake, PySpark, GCP Dataproc, GCP Dataflow, OpenAI API, Gemini API, Tableau, Jira, MLflow, Model Serving, Vector Search, Databricks SQL, Workflows / DLT, Great Expectations, dbt Cloud, AWS Redshift, CloudWatch, Glue Data Catalog, LangChain, Bash
 
 ### Senior BI Engineer at Baz Super App (2023 – 2024)
 
@@ -52,8 +58,10 @@ Led cross-cloud financial data streaming and automated marketing analytics on GC
 - Led sensitive financial data replication from AWS to BigQuery through a Kafka streaming pipeline, coordinating security, cloud, and data teams for compliant real-time availability.
 - Built and automated a Python ETL pipeline ingesting CleverTap marketing events into BigQuery, scheduled with GitHub Actions cron, enabling self-serve campaign reporting.
 - Implemented data validation and monitoring across cloud environments; worked with Databricks, Dataproc, Dataflow/Apache Beam, Pub/Sub, Cloud Functions, and Looker.
+- Tracked experiments in MLflow and served models and embeddings through Model Serving and Vector Search for the models built on the curated datasets.
+- Modeled finance and marketing domains dimensionally (star schema, slowly changing dimensions) with governed metric definitions, validated with Great Expectations and A/B test analysis of campaign performance.
 
-Technologies: Python, SQL, BigQuery, Kafka, AWS, GCP, Cloud Composer, Pub/Sub, Apache Beam, Databricks, Looker, CleverTap, GitHub Actions
+Technologies: Python, SQL, BigQuery, Kafka, AWS, GCP, Cloud Composer, Pub/Sub, Apache Beam, Databricks, Looker, CleverTap, GitHub Actions, MLflow, Model Serving, Vector Search, AWS MWAA, Great Expectations, dbt Cloud, Parquet
 
 ### Data Engineer / BI Lead at DiDi Food (2021 – 2023)
 
@@ -64,9 +72,10 @@ Optimized Spark SQL workloads, automated analyst reporting, and led a SQL compet
 - Tuned Spark SQL jobs via Python profiling and choke-point debugging, achieving a 40% reduction in job execution time.
 - Parameterized and automated SQL queries previously run manually by business users, saving ~100+ analyst hours per quarter.
 - Maintained data governance across customer-experience analytics pipelines spanning SQL Server and AWS sources (Athena, Glue, S3).
+- Modeled customer-experience analytics with dbt Core and Parquet data partitioned in S3, and automated the operational side with bash and cron on Linux.
 - Designed and led a query competency program that raised the team's internal performance score and unlocked additional compute allocation.
 
-Technologies: Python, SQL, Spark, Presto, Hive, AWS Athena, AWS Glue, AWS S3, Airflow, dbt, Tableau, SQL Server, GitLab, Linux
+Technologies: Python, SQL, Spark, Presto, Hive, AWS Athena, AWS Glue, AWS S3, Airflow, dbt Core, Tableau, SQL Server, GitLab, Linux, Bash
 
 ### Data Engineer at DGTIC UNAM (2019 – 2021)
 
@@ -82,22 +91,22 @@ Technologies: Python, SQL, R, Spark, PostgreSQL, Docker, Linux
 ## Skills
 
 - Languages: Python, SQL, PySpark, R, JavaScript, Bash
-- AWS: Glue, Lambda, Step Functions, DMS, S3, Athena, SAM, CloudFormation
+- AWS: Glue, Glue Data Catalog, Lambda, Step Functions, MWAA, DMS, S3, Athena, Redshift, RDS, ECS, DynamoDB, IAM, CloudWatch, SAM, CloudFormation
 - GCP: BigQuery, Dataform, Dataproc, Dataflow / Apache Beam, Pub/Sub, Cloud Functions, Cloud Composer, Cloud Storage, Cloud Logging
-- Data Platforms & Processing: Databricks, Delta Lake, Unity Catalog, Spark, DuckDB, Kafka, Presto, Hive, PostgreSQL, Microsoft Fabric, NoSQL databases
-- Architecture & Modeling: Medallion architecture, ETL/ELT pipeline design, Streaming pipelines, Dimensional modeling (star / snowflake schema), Data governance
-- DevOps & IaC: GitHub Actions, GitLab CI, Terraform, Docker, Git / GitHub / GitLab / Bitbucket, Jira, Confluence
+- Data Platforms & Processing: Databricks, Databricks SQL, Workflows / Delta Live Tables, MLflow, Model Serving, Vector Search, Delta Lake, Unity Catalog, Apache Iceberg, Spark, DuckDB, Kafka, Presto, Hive, PostgreSQL, Microsoft Fabric, DynamoDB, MongoDB, Parquet
+- Architecture & Modeling: Medallion architecture, ETL/ELT pipeline design, Streaming pipelines, Dimensional modeling (star / snowflake schema), Slowly changing dimensions (SCD), Data Vault, Semantic layer and metric definitions, S3 partitioning and compaction, Data governance, Data quality with Great Expectations, dbt Cloud and dbt Core
+- DevOps & IaC: GitHub Actions, GitLab CI, Terraform, Docker, Kubernetes, Bash / cron / SSH, Git / GitHub / GitLab / Bitbucket, Jira, Confluence
 - BI & Analytics: Power BI, Tableau, Looker, ThoughtSpot (NLQ), Quarto
-- AI Engineering: LLM integration (OpenAI, Gemini), Model Context Protocol (MCP), Agentic AI frameworks, Structured outputs, Natural-language querying
+- AI Engineering: LLM integration (OpenAI, Gemini, Vertex AI), Agentic frameworks: LangGraph, LangChain, CrewAI, Google ADK, Model Context Protocol (MCP), OpenRouter, Ollama, RAG and vector search, Structured outputs, Natural-language querying
 - Backend: FastAPI, Django, REST APIs, OOP
 
 ## Certifications
 
 - LLM Engineering with Structured Outputs — Weights & Biases, 2025
 - CI/CD for Machine Learning (GitOps) — Weights & Biases, 2024
-- Azure AI Fundamentals — Microsoft, 2024
+- Microsoft Certified: Azure AI Engineer Associate (AI-102) — Microsoft, 2025
 - Applying Machine Learning and AI Services on AWS — Cloud Academy, 2023
-- Engineer Data in Google Cloud — Google, 2023
+- 31 Google Cloud skill badges, Data Engineering and ML paths — Google Cloud Skills Boost, 2023
 
 ## Education
 
@@ -106,6 +115,10 @@ Technologies: Python, SQL, R, Spark, PostgreSQL, Docker, Linux
 
 ## Projects
 
+- [Local LLM for Bank Statements](https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements): Runs a local model (Ollama) with structured output over sensitive bank statements, so records are extracted without sending financial data to a third party.
+- [OpenSearch Vector Database](https://github.com/dar4datascience/opensearch-vector-db): Vector database built on OpenSearch for embedding retrieval (Python, Jupyter).
+- [DatosMex](https://github.com/dar4datascience/DatosMex): Python client for Mexico's open statistical databases, handling pagination and rate limits so the public APIs can be queried like a normal data source.
+- [Quacky DENUE](https://github.com/dar4datascience/Quacky-DENUE): Ingests historical DENUE open data (Mexico's national statistics directory) into DuckDB for analysis.
 - [Equal Earth Poipoi](https://github.com/dar4datascience/Equal-Earth-Poipoi): R Shiny dashboard that compares the area of any two countries under Mercator (EPSG:3395) and Equal Earth (EPSG:8857) projections, overlays each country's Mercator outline on its true shape to quantify distortion (e.g. Greenland ~16×), and compares Latin America as a block against the United States. Projections are re-centred on each country's meridian to avoid antimeridian splits. Demo: https://connect.posit.cloud/dar4datascience/content/01a0d67a-ee27-1f9e-1bd8-18a09de36d01
 - [Demo SNIIM Mexico](https://github.com/dar4datascience/Demo-SNIIM-Mexico): End-to-end retrieval example for Mexico's SNIIM market-price system (Secretaría de Economía): discovers available markets, builds date-range queries, downloads the HTML results and parses them into a clean pandas DataFrame with optional CSV export. Documented as a Quarto site. Demo: https://dar4datascience.github.io/Demo-SNIIM-Mexico/
 - [Catálogo Películas Biblioteca Vasconcelos](https://github.com/dar4datascience/Catalogo-Peliculas-Biblioteca-Vasconcelos): Data pipeline that turns the Biblioteca Vasconcelos film collection, published only as PDFs, into a searchable catalog: compares regex, Camelot and hybrid PDF table-extraction methods, enriches titles with TMDB/OMDb metadata and director filmographies, routes hard matches to fuzzy review, and publishes an interactive Quarto + ObservableJS site via GitHub Actions. Demo: https://dar4datascience.github.io/Catalogo-Peliculas-Biblioteca-Vasconcelos/
@@ -137,7 +150,7 @@ Technologies: Python, SQL, R, Spark, PostgreSQL, Docker, Linux
 
 ### Who is Daniel Amieva Rodriguez?
 
-Daniel Amieva Rodriguez is a Senior Data Engineer from Mexico City, Mexico, with 6+ years of experience building data platforms on AWS and GCP. He currently works at TeamStation AI and previously held data and BI engineering roles at Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.
+Daniel Amieva Rodriguez is a Senior Data Engineer from Mexico City, Mexico, with 7 years of experience building data platforms on AWS and GCP. He currently works at TeamStation AI and previously held data and BI engineering roles at Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.
 
 ### What does Daniel Amieva Rodriguez do?
 
@@ -161,7 +174,7 @@ Yes. Daniel Amieva Rodriguez is a Senior Data Engineer. His official titles have
 
 ### What technologies does Daniel Amieva Rodriguez specialize in?
 
-Python, SQL, PySpark, AWS (Glue, Lambda, Step Functions, DMS, SAM), GCP (BigQuery, Dataform, Dataproc, Dataflow), Databricks and Delta Lake, DuckDB, Kafka, PostgreSQL, GitHub Actions, Terraform, and LLM/MCP integration.
+Python, SQL, PySpark, AWS (Glue, Lambda, Step Functions, MWAA, DMS, S3, Athena, Redshift, SAM), GCP (BigQuery, Dataform, Dataproc, Dataflow), Databricks (Unity Catalog, Delta Lake, MLflow, Model Serving, Vector Search), dbt, Great Expectations, DuckDB, Kafka, PostgreSQL, GitHub Actions, Terraform, and LLM/MCP integration.
 
 ### Where is Daniel Amieva Rodriguez based?
 
