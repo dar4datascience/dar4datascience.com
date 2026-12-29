@@ -21,9 +21,9 @@ export const person = {
     { name: "Spanish", level: "Native" },
     { name: "English", level: "Fluent" },
   ],
-  yearsOfExperience: "6+",
+  yearsOfExperience: "7",
   summary:
-    "Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico City with 6+ years of experience delivering data platforms end to end across AWS, GCP, and Azure. He architects data lakes from scratch (a medallion lake on AWS Glue, Step Functions, Lambda, and DMS at TeamStation AI) and takes over existing platforms to optimize them (BigQuery tuning and asset decommissioning worth USD 1M+ per year at Rackspace Technology; 40% faster Spark SQL at DiDi Food). He works the full stack of the data path: FastAPI and Django backend modules that send application data into the lake, integrations with 10+ third-party services and APIs (Azure Monitor, ServiceNow, LeanIX, SharePoint, Power BI, CleverTap, ThoughtSpot), cross-cloud streaming (AWS to BigQuery via Kafka), CI/CD and infrastructure as code, and LLM/MCP integration so business users and AI agents can query governed data. Previous roles: Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.",
+    "Daniel Amieva Rodriguez is a Senior Full-Stack Data Engineer based in Mexico City with 7 years of experience delivering data platforms end to end across AWS, GCP, and Azure. He architects data lakes from scratch (a medallion lake on AWS Glue, Step Functions, Lambda, and DMS at TeamStation AI) and takes over existing platforms to optimize them (BigQuery tuning and asset decommissioning worth USD 1M+ per year at Rackspace Technology; 40% faster Spark SQL at DiDi Food). He works the full stack of the data path: FastAPI and Django backend modules that send application data into the lake, integrations with 10+ third-party services and APIs (Azure Monitor, ServiceNow, LeanIX, SharePoint, Power BI, CleverTap, ThoughtSpot), cross-cloud streaming (AWS to BigQuery via Kafka), CI/CD and infrastructure as code, and LLM/MCP integration so business users and AI agents can query governed data. Previous roles: Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.",
   differentiators: [
     "Architects data lakes from scratch (medallion architecture on AWS serverless) and optimizes inherited platforms (BigQuery, Spark, Databricks).",
     "Full-stack ownership: builds the FastAPI/Django backend modules that emit data, the pipelines that move it, and the BI/AI layer that serves it.",
@@ -56,6 +56,9 @@ export const experience: Role[] = [
     highlights: [
       "Architected a ground-up medallion data lake (bronze/silver/gold) with custom Python packages and AWS Glue, Step Functions, Lambda, and DMS streaming.",
       "Replaced Spark-heavy jobs with a DuckDB + Lambda architecture, cutting compute costs ~40% and processing time ~60% versus the equivalent Glue cluster approach.",
+      "Moved the lakehouse onto Apache Iceberg tables queried through DuckDB, replacing the previous table format to cut storage and compute cost while keeping the gold layer query-ready.",
+      "Owned the analytics domain across 12+ customer accounts: dimensional models (star schema, slowly changing dimensions), governed metric definitions, and curated feature and training datasets reused across teams.",
+      "Ran shell automation on Linux (bash, cron, SSH, log analysis) alongside MWAA and Step Functions orchestration, with CloudWatch monitoring and Great Expectations checks wired into CI.",
       "Developed REST API endpoints with FastAPI and contributed to the Django backend, owning features end to end from API design to production deployment.",
       "Offloaded analytics from the main application database into a dedicated PostgreSQL data warehouse and integrated ThoughtSpot BI for natural-language querying (NLQ).",
       "Built an AI-enhanced Quarto documentation system covering Step Functions, Lambdas, and custom packages to speed up team onboarding.",
@@ -78,6 +81,15 @@ export const experience: Role[] = [
       "CloudFormation",
       "Terraform",
       "Quarto",
+      "AWS MWAA",
+      "AWS Redshift",
+      "CloudWatch",
+      "Glue Data Catalog",
+      "Iceberg",
+      "dbt Cloud",
+      "Great Expectations",
+      "LangChain",
+      "Bash",
     ],
   },
   {
@@ -94,6 +106,9 @@ export const experience: Role[] = [
       "Led BigQuery SQL performance tuning and decommissioning of stale assets, delivering estimated annual savings exceeding USD 1,000,000 and freeing 1,500+ engineering hours per year.",
       "Built LLM-based applications for HR and BI use cases with OpenAI, Gemini, and agentic AI frameworks.",
       "Worked with Databricks, Delta Lake, Unity Catalog, and GCP Dataproc/Dataflow for large-scale processing.",
+      "Built and operated the Databricks analytics platform: Unity Catalog row-level filters and column masks, Databricks SQL, Workflows and Delta Live Tables, model lifecycle in MLflow, models served through Model Serving, and embeddings retrieved through Vector Search.",
+      "Designed dimensional models (star schema, slowly changing dimensions) and a governed semantic layer of business metric definitions, validated with Great Expectations suites and A/B test analysis.",
+      "Automated pipeline operations with bash and cron on Linux (file staging, reprocesses, log analysis) and monitored runs in CloudWatch.",
     ],
     technologies: [
       "Python",
@@ -112,6 +127,18 @@ export const experience: Role[] = [
       "Gemini API",
       "Tableau",
       "Jira",
+      "MLflow",
+      "Model Serving",
+      "Vector Search",
+      "Databricks SQL",
+      "Workflows / DLT",
+      "Great Expectations",
+      "dbt Cloud",
+      "AWS Redshift",
+      "CloudWatch",
+      "Glue Data Catalog",
+      "LangChain",
+      "Bash",
     ],
   },
   {
@@ -126,6 +153,8 @@ export const experience: Role[] = [
       "Led sensitive financial data replication from AWS to BigQuery through a Kafka streaming pipeline, coordinating security, cloud, and data teams for compliant real-time availability.",
       "Built and automated a Python ETL pipeline ingesting CleverTap marketing events into BigQuery, scheduled with GitHub Actions cron, enabling self-serve campaign reporting.",
       "Implemented data validation and monitoring across cloud environments; worked with Databricks, Dataproc, Dataflow/Apache Beam, Pub/Sub, Cloud Functions, and Looker.",
+      "Tracked experiments in MLflow and served models and embeddings through Model Serving and Vector Search for the models built on the curated datasets.",
+      "Modeled finance and marketing domains dimensionally (star schema, slowly changing dimensions) with governed metric definitions, validated with Great Expectations and A/B test analysis of campaign performance.",
     ],
     technologies: [
       "Python",
@@ -141,6 +170,13 @@ export const experience: Role[] = [
       "Looker",
       "CleverTap",
       "GitHub Actions",
+      "MLflow",
+      "Model Serving",
+      "Vector Search",
+      "AWS MWAA",
+      "Great Expectations",
+      "dbt Cloud",
+      "Parquet",
     ],
   },
   {
@@ -155,6 +191,7 @@ export const experience: Role[] = [
       "Tuned Spark SQL jobs via Python profiling and choke-point debugging, achieving a 40% reduction in job execution time.",
       "Parameterized and automated SQL queries previously run manually by business users, saving ~100+ analyst hours per quarter.",
       "Maintained data governance across customer-experience analytics pipelines spanning SQL Server and AWS sources (Athena, Glue, S3).",
+      "Modeled customer-experience analytics with dbt Core and Parquet data partitioned in S3, and automated the operational side with bash and cron on Linux.",
       "Designed and led a query competency program that raised the team's internal performance score and unlocked additional compute allocation.",
     ],
     technologies: [
@@ -167,11 +204,12 @@ export const experience: Role[] = [
       "AWS Glue",
       "AWS S3",
       "Airflow",
-      "dbt",
+      "dbt Core",
       "Tableau",
       "SQL Server",
       "GitLab",
       "Linux",
+      "Bash",
     ],
   },
   {
@@ -199,11 +237,19 @@ export const skills: { category: string; items: string[] }[] = [
     category: "AWS",
     items: [
       "Glue",
+      "Glue Data Catalog",
       "Lambda",
       "Step Functions",
+      "MWAA",
       "DMS",
       "S3",
       "Athena",
+      "Redshift",
+      "RDS",
+      "ECS",
+      "DynamoDB",
+      "IAM",
+      "CloudWatch",
       "SAM",
       "CloudFormation",
     ],
@@ -226,8 +272,14 @@ export const skills: { category: string; items: string[] }[] = [
     category: "Data Platforms & Processing",
     items: [
       "Databricks",
+      "Databricks SQL",
+      "Workflows / Delta Live Tables",
+      "MLflow",
+      "Model Serving",
+      "Vector Search",
       "Delta Lake",
       "Unity Catalog",
+      "Apache Iceberg",
       "Spark",
       "DuckDB",
       "Kafka",
@@ -235,7 +287,9 @@ export const skills: { category: string; items: string[] }[] = [
       "Hive",
       "PostgreSQL",
       "Microsoft Fabric",
-      "NoSQL databases",
+      "DynamoDB",
+      "MongoDB",
+      "Parquet",
     ],
   },
   {
@@ -245,7 +299,13 @@ export const skills: { category: string; items: string[] }[] = [
       "ETL/ELT pipeline design",
       "Streaming pipelines",
       "Dimensional modeling (star / snowflake schema)",
+      "Slowly changing dimensions (SCD)",
+      "Data Vault",
+      "Semantic layer and metric definitions",
+      "S3 partitioning and compaction",
       "Data governance",
+      "Data quality with Great Expectations",
+      "dbt Cloud and dbt Core",
     ],
   },
   {
@@ -255,6 +315,8 @@ export const skills: { category: string; items: string[] }[] = [
       "GitLab CI",
       "Terraform",
       "Docker",
+      "Kubernetes",
+      "Bash / cron / SSH",
       "Git / GitHub / GitLab / Bitbucket",
       "Jira",
       "Confluence",
@@ -267,9 +329,12 @@ export const skills: { category: string; items: string[] }[] = [
   {
     category: "AI Engineering",
     items: [
-      "LLM integration (OpenAI, Gemini)",
+      "LLM integration (OpenAI, Gemini, Vertex AI)",
+      "Agentic frameworks: LangGraph, LangChain, CrewAI, Google ADK",
       "Model Context Protocol (MCP)",
-      "Agentic AI frameworks",
+      "OpenRouter",
+      "Ollama",
+      "RAG and vector search",
       "Structured outputs",
       "Natural-language querying",
     ],
@@ -291,13 +356,21 @@ export const certifications = [
     issuer: "Weights & Biases",
     year: 2024,
   },
-  { name: "Azure AI Fundamentals", issuer: "Microsoft", year: 2024 },
+  {
+    name: "Microsoft Certified: Azure AI Engineer Associate (AI-102)",
+    issuer: "Microsoft",
+    year: 2025,
+  },
   {
     name: "Applying Machine Learning and AI Services on AWS",
     issuer: "Cloud Academy",
     year: 2023,
   },
-  { name: "Engineer Data in Google Cloud", issuer: "Google", year: 2023 },
+  {
+    name: "31 Google Cloud skill badges, Data Engineering and ML paths",
+    issuer: "Google Cloud Skills Boost",
+    year: 2023,
+  },
 ];
 
 export const education = [
@@ -323,6 +396,35 @@ export const projects: {
   featured?: boolean;
   tags: string[];
 }[] = [
+  {
+    name: "Local LLM for Bank Statements",
+    description:
+      "Runs a local model (Ollama) with structured output over sensitive bank statements, so records are extracted without sending financial data to a third party.",
+    url: "https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements",
+    featured: true,
+    tags: ["R", "Ollama", "Local LLM", "Structured outputs"],
+  },
+  {
+    name: "OpenSearch Vector Database",
+    description:
+      "Vector database built on OpenSearch for embedding retrieval (Python, Jupyter).",
+    url: "https://github.com/dar4datascience/opensearch-vector-db",
+    tags: ["Python", "OpenSearch", "Vector search", "Jupyter"],
+  },
+  {
+    name: "DatosMex",
+    description:
+      "Python client for Mexico's open statistical databases, handling pagination and rate limits so the public APIs can be queried like a normal data source.",
+    url: "https://github.com/dar4datascience/DatosMex",
+    tags: ["Python", "REST API", "Open data"],
+  },
+  {
+    name: "Quacky DENUE",
+    description:
+      "Ingests historical DENUE open data (Mexico's national statistics directory) into DuckDB for analysis.",
+    url: "https://github.com/dar4datascience/Quacky-DENUE",
+    tags: ["Python", "DuckDB", "Open data"],
+  },
   {
     name: "Equal Earth Poipoi",
     description:
@@ -485,7 +587,7 @@ export const faq: { question: string; answer: string }[] = [
   {
     question: "Who is Daniel Amieva Rodriguez?",
     answer:
-      "Daniel Amieva Rodriguez is a Senior Data Engineer from Mexico City, Mexico, with 6+ years of experience building data platforms on AWS and GCP. He currently works at TeamStation AI and previously held data and BI engineering roles at Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.",
+      "Daniel Amieva Rodriguez is a Senior Data Engineer from Mexico City, Mexico, with 7 years of experience building data platforms on AWS and GCP. He currently works at TeamStation AI and previously held data and BI engineering roles at Rackspace Technology, Baz Super App, DiDi Food, and DGTIC UNAM.",
   },
   {
     question: "What does Daniel Amieva Rodriguez do?",
@@ -515,7 +617,7 @@ export const faq: { question: string; answer: string }[] = [
   {
     question: "What technologies does Daniel Amieva Rodriguez specialize in?",
     answer:
-      "Python, SQL, PySpark, AWS (Glue, Lambda, Step Functions, DMS, SAM), GCP (BigQuery, Dataform, Dataproc, Dataflow), Databricks and Delta Lake, DuckDB, Kafka, PostgreSQL, GitHub Actions, Terraform, and LLM/MCP integration.",
+      "Python, SQL, PySpark, AWS (Glue, Lambda, Step Functions, MWAA, DMS, S3, Athena, Redshift, SAM), GCP (BigQuery, Dataform, Dataproc, Dataflow), Databricks (Unity Catalog, Delta Lake, MLflow, Model Serving, Vector Search), dbt, Great Expectations, DuckDB, Kafka, PostgreSQL, GitHub Actions, Terraform, and LLM/MCP integration.",
   },
   {
     question: "Where is Daniel Amieva Rodriguez based?",
