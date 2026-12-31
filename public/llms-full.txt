@@ -115,6 +115,8 @@ Technologies: Python, SQL, R, Spark, PostgreSQL, Docker, Linux
 
 ## Projects
 
+- [AI-POC — Agentic Stack Showcase](https://github.com/dar4datascience/AI-POC): Runs the same research-brief agent pipeline across CrewAI, LangGraph, and Google ADK plus raw OpenRouter model access, unified behind one FastAPI backend streaming live Server-Sent Events (steps, tool calls, guardrail triggers, human-in-the-loop interrupts, token and cost metrics) to a React frontend, documented as a Quarto site.
+- [Presidio Cross-Sector Data Privacy POC](https://github.com/dar4datascience/presidio-poc): End-to-end proof of concept built on Microsoft Presidio that de-identifies realistic data across four regulated industries (banking, marketing, logistics, healthcare) with a LangGraph-orchestrated privacy pipeline and a deterministic release gate before any payload reaches an external LLM.
 - [Local LLM for Bank Statements](https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements): Runs a local model (Ollama) with structured output over sensitive bank statements, so records are extracted without sending financial data to a third party.
 - [OpenSearch Vector Database](https://github.com/dar4datascience/opensearch-vector-db): Vector database built on OpenSearch for embedding retrieval (Python, Jupyter).
 - [DatosMex](https://github.com/dar4datascience/DatosMex): Python client for Mexico's open statistical databases, handling pagination and rate limits so the public APIs can be queried like a normal data source.

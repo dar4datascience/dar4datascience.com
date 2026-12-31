@@ -397,6 +397,22 @@ export const projects: {
   tags: string[];
 }[] = [
   {
+    name: "AI-POC — Agentic Stack Showcase",
+    description:
+      "Runs the same research-brief agent pipeline across CrewAI, LangGraph, and Google ADK plus raw OpenRouter model access, unified behind one FastAPI backend streaming live Server-Sent Events (steps, tool calls, guardrail triggers, human-in-the-loop interrupts, token and cost metrics) to a React frontend, documented as a Quarto site.",
+    url: "https://github.com/dar4datascience/AI-POC",
+    featured: true,
+    tags: ["Python", "CrewAI", "LangGraph", "Google ADK", "FastAPI", "React"],
+  },
+  {
+    name: "Presidio Cross-Sector Data Privacy POC",
+    description:
+      "End-to-end proof of concept built on Microsoft Presidio that de-identifies realistic data across four regulated industries (banking, marketing, logistics, healthcare) with a LangGraph-orchestrated privacy pipeline and a deterministic release gate before any payload reaches an external LLM.",
+    url: "https://github.com/dar4datascience/presidio-poc",
+    featured: true,
+    tags: ["Python", "Microsoft Presidio", "LangGraph", "Data privacy", "PII de-identification"],
+  },
+  {
     name: "Local LLM for Bank Statements",
     description:
       "Runs a local model (Ollama) with structured output over sensitive bank statements, so records are extracted without sending financial data to a third party.",
